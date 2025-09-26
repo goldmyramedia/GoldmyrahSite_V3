@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<AssemblyTitle>GoldmyrahSite</AssemblyTitle>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+		<Company>GoldmyrahSite</Company>
+		<Product>GoldmyrahSite</Product>
+		<InformationalVersion>1.0.0</InformationalVersion>
+		<Configuration>Debug</Configuration>
+	</PropertyGroup>
+	<ItemGroup>
+		<Content Include="Assets\**\*.*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+	
+</Project>
